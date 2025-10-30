@@ -1,0 +1,10 @@
+body{
+    background-color: gray;
+}
+div{
+    background-color: blue;
+    text-align: center;
+    width: 90%;
+    margin: auto;
+    font-family:sans-serif;
+}
